@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Barang - LocalStorage</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<h2>Aplikasi Inventory Barang</h2>
+
+<div class="form-box">
+    <input type="text" id="nama" placeholder="Nama Barang">
+    <input type="text" id="kategori" placeholder="Kategori Barang">
+    <input type="number" id="jumlah" placeholder="Jumlah">
+    <input type="number" id="harga" placeholder="Harga (Rp)">
+    <button id="btnAdd">Tambah Barang</button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Nama Barang</th>
+            <th>Kategori</th>
+            <th>Jumlah</th>
+            <th>Harga</th>
+            <th>Total Nilai</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody id="dataTable"></tbody>
+</table>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

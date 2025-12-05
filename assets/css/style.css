@@ -1,0 +1,35 @@
+body { 
+    font-family: Arial; 
+    padding: 20px; 
+}
+h2 { 
+    margin-bottom: 20px; 
+}
+.form-box input { 
+    padding: 8px; 
+    margin: 5px; 
+    width: 200px; 
+}
+button { 
+    background: green; 
+    color: #fff; 
+    border: none; 
+    padding: 10px; 
+    cursor: pointer; 
+}
+table { 
+    margin-top: 20px; 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+th, td { 
+    border: 1px solid #aaa; 
+    padding: 8px; 
+    text-align: center; 
+}
+button.edit { 
+    background: blue; 
+}
+button.delete { 
+    background: red; 
+}
